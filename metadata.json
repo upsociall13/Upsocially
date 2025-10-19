@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Prompt Extractor & Recreator",
+  "description": "An application that extracts the text prompt from an AI-generated image and then uses it to recreate your own photo in that style.",
+  "requestFramePermissions": []
+}
